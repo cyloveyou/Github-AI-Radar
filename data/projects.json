@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-23",
+  "updated_at": "2026-12-19",
   "projects": {
     "alibaba/open-code-review": {
       "name": "Open Code Review",
@@ -794,10 +794,11 @@
         "automation"
       ],
       "first_seen": "2026-10-18",
-      "last_reported": "2026-11-07",
+      "last_reported": "2026-12-19",
       "reports": [
         "daily/2026/10/2026-10-18.md",
-        "daily/2026/11/2026-11-07.md"
+        "daily/2026/11/2026-11-07.md",
+        "daily/2026/12/2026-12-19.md"
       ],
       "status": "watching"
     },
@@ -2008,6 +2009,61 @@
         "daily/2026/11/2026-11-23.md"
       ],
       "status": "watching"
+    },
+    "microsoft/FreeHand": {
+      "name": "FreeHand",
+      "repo_url": "https://github.com/microsoft/FreeHand",
+      "categories": [
+        "agent-harness"
+      ],
+      "first_seen": "2026-12-19",
+      "reports": [
+        "daily/2026/12/2026-12-19.md"
+      ],
+      "status": "watching",
+      "last_reported": "2026-12-19"
+    },
+    "walidboulanouar/freefall": {
+      "name": "Freefall",
+      "repo_url": "https://github.com/walidboulanouar/freefall",
+      "categories": [
+        "computer-use",
+        "voice-agent"
+      ],
+      "first_seen": "2026-12-19",
+      "reports": [
+        "daily/2026/12/2026-12-19.md"
+      ],
+      "status": "watching",
+      "last_reported": "2026-12-19"
+    },
+    "truefoundry/trueforge": {
+      "name": "TrueForge",
+      "repo_url": "https://github.com/truefoundry/trueforge",
+      "categories": [
+        "agent-runtime",
+        "agent-harness"
+      ],
+      "first_seen": "2026-12-19",
+      "reports": [
+        "daily/2026/12/2026-12-19.md"
+      ],
+      "status": "watching",
+      "last_reported": "2026-12-19"
+    },
+    "LARK-AI-Lab/Recurva": {
+      "name": "Recurva",
+      "repo_url": "https://github.com/LARK-AI-Lab/Recurva",
+      "categories": [
+        "agent-harness",
+        "recursive-optimization"
+      ],
+      "first_seen": "2026-12-19",
+      "reports": [
+        "daily/2026/12/2026-12-19.md"
+      ],
+      "status": "watching",
+      "last_reported": "2026-12-19"
     }
   }
 }
