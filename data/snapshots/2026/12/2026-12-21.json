@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-21",
+  "observation_utc": "2026-12-20T23:58:07.361519+00:00",
+  "source": "GitHub official REST /repos and /readme; counts captured earlier in same run",
+  "projects": {
+    "ccch1mneyyy/dsh-Go": {
+      "stars": 67238,
+      "forks": 2560,
+      "created_at": "2026-10-25T08:09:52Z",
+      "pushed_at": "2026-12-20T23:03:46Z",
+      "html_url": "https://github.com/ccch1mneyyy/dsh-Go"
+    },
+    "HiveForensics-AI/knolo-core": {
+      "stars": 792,
+      "forks": 314,
+      "created_at": "2025-08-24T20:27:08Z",
+      "pushed_at": "2026-12-20T22:06:20Z",
+      "html_url": "https://github.com/HiveForensics-AI/knolo-core"
+    },
+    "Leonxlnx/cinetic": {
+      "stars": 6826,
+      "forks": 451,
+      "created_at": "2026-09-28T22:57:22Z",
+      "pushed_at": "2026-12-19T21:40:49Z",
+      "html_url": "https://github.com/Leonxlnx/cinetic"
+    },
+    "sickn33/agentic-awesome-skills": {
+      "stars": 52750,
+      "forks": 7646,
+      "created_at": "2026-01-14T17:48:09Z",
+      "pushed_at": "2026-12-20T21:30:14Z",
+      "html_url": "https://github.com/sickn33/agentic-awesome-skills"
+    },
+    "openai/plugins": {
+      "stars": 12436,
+      "forks": 1459,
+      "created_at": "2026-03-04T21:52:32Z",
+      "pushed_at": "2026-12-18T00:03:26Z",
+      "html_url": "https://github.com/openai/plugins"
+    }
+  },
+  "metric_note": "Instant counts, not daily growth."
+}

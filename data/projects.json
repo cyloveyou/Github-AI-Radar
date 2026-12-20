@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19",
+  "updated_at": "2026-12-21",
   "projects": {
     "alibaba/open-code-review": {
       "name": "Open Code Review",
@@ -2064,6 +2064,77 @@
       ],
       "status": "watching",
       "last_reported": "2026-12-19"
+    },
+    "ccch1mneyyy/dsh-Go": {
+      "name": "DSH Go",
+      "repo_url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "categories": [
+        "agent-harness",
+        "mobile-agent"
+      ],
+      "first_seen": "2026-11-01",
+      "reports": [
+        "daily/2026/11/2026-11-01.md",
+        "daily/2026/12/2026-12-21.md"
+      ],
+      "status": "watching",
+      "last_reported": "2026-12-21"
+    },
+    "HiveForensics-AI/knolo-core": {
+      "name": "Knolo",
+      "repo_url": "https://github.com/HiveForensics-AI/knolo-core",
+      "categories": [
+        "context-memory",
+        "rag"
+      ],
+      "first_seen": "2026-12-21",
+      "reports": [
+        "daily/2026/12/2026-12-21.md"
+      ],
+      "status": "watching",
+      "last_reported": "2026-12-21"
+    },
+    "Leonxlnx/cinetic": {
+      "name": "Cinetic",
+      "repo_url": "https://github.com/Leonxlnx/cinetic",
+      "categories": [
+        "skill",
+        "automation"
+      ],
+      "first_seen": "2026-12-21",
+      "reports": [
+        "daily/2026/12/2026-12-21.md"
+      ],
+      "status": "watching",
+      "last_reported": "2026-12-21"
+    },
+    "sickn33/agentic-awesome-skills": {
+      "name": "Agentic Awesome Skills",
+      "repo_url": "https://github.com/sickn33/agentic-awesome-skills",
+      "categories": [
+        "skill",
+        "agent-tools"
+      ],
+      "first_seen": "2026-12-21",
+      "reports": [
+        "daily/2026/12/2026-12-21.md"
+      ],
+      "status": "watching",
+      "last_reported": "2026-12-21"
+    },
+    "openai/plugins": {
+      "name": "OpenAI Plugins",
+      "repo_url": "https://github.com/openai/plugins",
+      "categories": [
+        "coding-agent",
+        "plugin"
+      ],
+      "first_seen": "2026-12-21",
+      "reports": [
+        "daily/2026/12/2026-12-21.md"
+      ],
+      "status": "watching",
+      "last_reported": "2026-12-21"
     }
   }
 }
