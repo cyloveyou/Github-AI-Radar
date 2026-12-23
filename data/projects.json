@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-24",
   "projects": {
     "alibaba/open-code-review": {
       "name": "Open Code Review",
@@ -2135,6 +2135,77 @@
       ],
       "status": "watching",
       "last_reported": "2026-12-21"
+    },
+    "NVIDIA/NOCA": {
+      "name": "NOCA",
+      "repo_url": "https://github.com/NVIDIA/NOCA",
+      "categories": [
+        "computer-use",
+        "sandbox"
+      ],
+      "first_seen": "2026-12-24",
+      "last_reported": "2026-12-24",
+      "reports": [
+        "daily/2026/12/2026-12-24.md"
+      ],
+      "status": "watching"
+    },
+    "1jehuang/jcode": {
+      "name": "jcode",
+      "repo_url": "https://github.com/1jehuang/jcode",
+      "categories": [
+        "coding-agent",
+        "agent-harness"
+      ],
+      "first_seen": "2026-12-24",
+      "last_reported": "2026-12-24",
+      "reports": [
+        "daily/2026/12/2026-12-24.md"
+      ],
+      "status": "watching"
+    },
+    "antirez/ds4": {
+      "name": "DwarfStar",
+      "repo_url": "https://github.com/antirez/ds4",
+      "categories": [
+        "local-model",
+        "inference"
+      ],
+      "first_seen": "2026-12-24",
+      "last_reported": "2026-12-24",
+      "reports": [
+        "daily/2026/12/2026-12-24.md"
+      ],
+      "status": "watching"
+    },
+    "cloudspannerecosystem/spannercg": {
+      "name": "SpannerCG",
+      "repo_url": "https://github.com/cloudspannerecosystem/spannercg",
+      "categories": [
+        "context-engineering",
+        "coding-agent"
+      ],
+      "first_seen": "2026-12-24",
+      "last_reported": "2026-12-24",
+      "reports": [
+        "daily/2026/12/2026-12-24.md"
+      ],
+      "status": "watching"
+    },
+    "future-agi/omega": {
+      "name": "Omega",
+      "repo_url": "https://github.com/future-agi/omega",
+      "categories": [
+        "agent-runtime",
+        "multi-agent",
+        "memory"
+      ],
+      "first_seen": "2026-12-24",
+      "last_reported": "2026-12-24",
+      "reports": [
+        "daily/2026/12/2026-12-24.md"
+      ],
+      "status": "watching"
     }
   }
 }
