@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24",
+  "updated_at": "2026-12-25",
   "projects": {
     "alibaba/open-code-review": {
       "name": "Open Code Review",
@@ -2204,6 +2204,76 @@
       "last_reported": "2026-12-24",
       "reports": [
         "daily/2026/12/2026-12-24.md"
+      ],
+      "status": "watching"
+    },
+    "google-gemini/demolab": {
+      "name": "DemoLab",
+      "repo_url": "https://github.com/google-gemini/demolab",
+      "categories": [
+        "skill",
+        "research-agent"
+      ],
+      "first_seen": "2026-12-25",
+      "last_reported": "2026-12-25",
+      "reports": [
+        "daily/2026/12/2026-12-25.md"
+      ],
+      "status": "watching"
+    },
+    "PycKamil/skyfall": {
+      "name": "Skyfall",
+      "repo_url": "https://github.com/PycKamil/skyfall",
+      "categories": [
+        "computer-use",
+        "local-model"
+      ],
+      "first_seen": "2026-12-25",
+      "last_reported": "2026-12-25",
+      "reports": [
+        "daily/2026/12/2026-12-25.md"
+      ],
+      "status": "watching"
+    },
+    "yetone/alma": {
+      "name": "Alma",
+      "repo_url": "https://github.com/yetone/alma",
+      "categories": [
+        "agent-harness",
+        "control-plane"
+      ],
+      "first_seen": "2026-12-25",
+      "last_reported": "2026-12-25",
+      "reports": [
+        "daily/2026/12/2026-12-25.md"
+      ],
+      "status": "watching"
+    },
+    "pydantic/monty": {
+      "name": "Monty",
+      "repo_url": "https://github.com/pydantic/monty",
+      "categories": [
+        "sandbox",
+        "agent-runtime"
+      ],
+      "first_seen": "2026-12-25",
+      "last_reported": "2026-12-25",
+      "reports": [
+        "daily/2026/12/2026-12-25.md"
+      ],
+      "status": "watching"
+    },
+    "anomalyco/rune": {
+      "name": "Rune",
+      "repo_url": "https://github.com/anomalyco/rune",
+      "categories": [
+        "agent-tools",
+        "ui-testing"
+      ],
+      "first_seen": "2026-12-25",
+      "last_reported": "2026-12-25",
+      "reports": [
+        "daily/2026/12/2026-12-25.md"
       ],
       "status": "watching"
     }

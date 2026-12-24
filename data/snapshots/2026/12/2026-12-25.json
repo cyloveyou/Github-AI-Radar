@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-25",
+  "observation_utc": "2026-12-24T23:57Z (approximate)",
+  "source": "GitHub official REST /repos and README",
+  "projects": {
+    "google-gemini/demolab": {
+      "stars": 9364,
+      "forks": 588,
+      "license": "Apache-2.0",
+      "created_at": "2026-10-20T10:05:59Z",
+      "pushed_at": "2026-12-24T15:00:21Z",
+      "html_url": "https://github.com/google-gemini/demolab"
+    },
+    "PycKamil/skyfall": {
+      "stars": 2648,
+      "forks": 171,
+      "license": "MIT",
+      "created_at": "2026-12-19T22:45:06Z",
+      "pushed_at": "2026-12-24T23:54:57Z",
+      "html_url": "https://github.com/PycKamil/skyfall"
+    },
+    "yetone/alma": {
+      "stars": 912,
+      "forks": 163,
+      "license": "MIT",
+      "created_at": "2026-12-24T12:09:19Z",
+      "pushed_at": "2026-12-24T23:51:00Z",
+      "html_url": "https://github.com/yetone/alma"
+    },
+    "pydantic/monty": {
+      "stars": 9851,
+      "forks": 582,
+      "license": "MIT",
+      "created_at": "2023-05-28T11:13:38Z",
+      "pushed_at": "2026-12-24T22:37:33Z",
+      "html_url": "https://github.com/pydantic/monty"
+    },
+    "anomalyco/rune": {
+      "stars": 14465,
+      "forks": 660,
+      "license": "MIT",
+      "created_at": "2026-10-22T05:51:40Z",
+      "pushed_at": "2026-12-24T22:06:41Z",
+      "html_url": "https://github.com/anomalyco/rune"
+    }
+  },
+  "metric_note": "Instant counts, not daily growth."
+}
